@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Lab2</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="news_image">News image</string>
+    <string name="page_number">Page 1 of 1</string>
+    <string name="arrow_right">→</string>
+    <string name="arrow_left">←</string>
+    <string name="back">Back</string>
+</resources>
